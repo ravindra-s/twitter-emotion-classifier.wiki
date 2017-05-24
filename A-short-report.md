@@ -1,4 +1,4 @@
-## Emotion Classification on Twitter Dataset
+# Emotion Classification on Twitter Dataset
 
 ### Goal 
 To build a set of classifiers to perform emotion analysis/classification on a Twitter dataset.
@@ -9,12 +9,15 @@ happy, sad, surprised, angry, fear, anxious
 (A tweet which contains '#happy' is considered an instance with class label "happy")
 
 ### Dataset
-I had crawled the dataset using Twitter API with 6 search terms corresponding to the 6 class labels.
+I had crawled the dataset using Twitter API with 6 search terms corresponding to the 6 class labels. 
+Columns: Tweet ID|Language|Is_Retweet|Twitter_Handle|Tweet_Text
 
 Original raw dataset size: 3835772 tweets
 
 Cleaned dataset size: 216042 tweets
 (That's right! 94% of the collected data was thrown out. :-)
+
+The final dataset has just two columns: Class_Label|Tweet_Text
 
 ### Raw Dataset Cleaning
 So why was 94% of the data was thrown out? For the classification task I removed:
@@ -85,3 +88,5 @@ There is never enough data. So I will focus on option number 2 and 3  above. Thi
 1) Create word-embedding features - Word2Vec, GloVe
 2) Use neural network models - Multilayer Perceptron (MLP), Convolutional Neural Network (CNN)
 3) Get more data (Well. It won't hurt to have it ;)
+
+**Note:** As per Twitter dataset sharing [policy](https://dev.twitter.com/overview/terms/agreement-and-policy#f-be-a-good-partner-to-twitter), I am not sharing the dataset publicly. If you are interested you can contact me.
