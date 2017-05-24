@@ -82,7 +82,7 @@ None of these additional transformation succeeded in improving the model perform
 2) We need more features (perhaps intelligent ones) from the existing data
 3) We need some other classifier (Neural Nets!)
 
-There is never enough data. So I will focus on option number 2 and 3  above. This is covered in Future Work section.
+There is never enough data. So I will focus on option number 2 and 3  above. This is covered in next section.
 
 ### Ongoing/Future Work
 1) Create word-embedding features - Word2Vec, GloVe
