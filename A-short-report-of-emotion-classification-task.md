@@ -86,7 +86,7 @@ There is never enough data. So I will focus on option number 2 and 3  above. Thi
 
 ### Ongoing/Future Work
 1) Create word-embedding features - Word2Vec, GloVe
-2) Use neural network models - Multilayer Perceptron (MLP), Convolutional Neural Network (CNN)
+2) Use neural network models - Multilayer Perceptron (MLP), Convolutional Neural Nets (CNN)
 3) Get more data (Well. It won't hurt to have it ;)
 
 **Note:** As per Twitter dataset sharing [policy](https://dev.twitter.com/overview/terms/agreement-and-policy#f-be-a-good-partner-to-twitter), I am not sharing the dataset publicly. If you are interested you can contact me.
